@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jimmy's Diner — Order Online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header class="brand">
+    <h1><span class="fork">🍽️</span>Jimmy's Diner</h1>
+    <p>The best burgers and pizzas in town</p>
+  </header>
+
+  <div class="layout">
+    <div class="panel">
+      <div class="menu-header">Today's Menu</div>
+      <div class="menu-list" id="menuList"></div>
+    </div>
+
+    <div class="ticket-wrap">
+      <div class="panel ticket">
+        <div class="ticket-head">
+          <div class="title">Your Order</div>
+          <div class="sub" id="ticketDate"></div>
+        </div>
+        <div class="ticket-body" id="ticketBody">
+          <div class="ticket-empty">No items yet — add something tasty 🍕</div>
+        </div>
+        <div class="ticket-total" id="ticketTotalWrap" style="display:none;">
+          <span>Total</span>
+          <span class="amount" id="ticketTotal">$0</span>
+        </div>
+        <button class="cta" id="completeBtn" disabled>Complete order</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
